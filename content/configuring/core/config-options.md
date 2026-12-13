@@ -728,6 +728,7 @@ Category: `render`
 | cm_sdr_eotf | Default transfer function for displaying SDR apps. `default` - Use default value (sRGB), `gamma22` - treat unspecified as Gamma 2.2, `gamma22force` - treat unspecified and sRGB as Gamma 2.2, `srgb` - treat unspecified as sRGB. Options: `"default"`/`"gamma22"`/`"gamma22force"`/`"srgb"` | string | `"default"` | |
 | ctm_animation | Whether to enable a fade animation for CTM changes (hyprsunset). 2 means "auto" which disables them on NVIDIA | int | `2` | [0 - 2] |
 | commit_timing_enabled | Enable commit timing proto. Requires restart | bool | `true` | |
+| cursor_only_commits | When only the hardware cursor moved, move the cursor plane without rendering a new frame. Lowers GPU use while moving the mouse. Only applies on atomic KMS with `debug:damage_tracking` set to full and `debug:vfr` on | bool | `true` | |
 | direct_scanout | Enables direct scanout. Direct scanout attempts to reduce lag when there is only one fullscreen application on a screen (game). It is also recommended to set this to false if the fullscreen application shows graphical glitches. `0` - disabled, `1` - enabled, `2` - auto (enabled with content type 'game') | int | `0` | [0 - 2] |
 | expand_undersized_textures | Whether to expand undersized textures along the edge, or rather stretch the entire texture | bool | `true` | |
 | fp16_sdr_tf | Internal workbuffer transfer function for fp16 in SDR mode. 0 - monitor, 1 - linear | int | `0` | [0 - 1] |
